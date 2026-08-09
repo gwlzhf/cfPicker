@@ -30,3 +30,8 @@ Installing hosts entries requires macOS administrator authorization. You can als
 ## Privacy
 
 The application does not contain API keys, access tokens, passwords, or other private credentials. During operation, it performs DNS, HTTP, and TLS tests for the domain entered by the user and accesses public IP range endpoints provided by edge service providers.
+
+## Acknowledgements
+
+- Some implementation ideas were inspired by [CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest/).
+- Thanks to [OpenCode](https://opencode.ai/go?ref=YC7YFFM0SR) for assisting with the development of this project. Developers can register through the invitation link.
