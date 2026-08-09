@@ -29,4 +29,8 @@
 
 ## 隐私说明
 
-程序不内置 API Key、访问令牌、密码或其他私人凭据。运行时只会根据用户输入的域名进行 DNS、HTTP 和 TLS 连接测试，并访问相关服务商公开的 IP 段接口。
+运行时只会根据用户输入的域名进行 DNS、HTTP 和 TLS 连接测试，并访问相关服务商公开的 IP 段接口。
+
+## 致谢
+部分参考 CloudflareSpeedTest
+https://github.com/XIU2/CloudflareSpeedTest/
